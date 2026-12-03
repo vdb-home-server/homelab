@@ -4,6 +4,8 @@ services:
     image: nextcloud:35
     container_name: nextcloud
     restart: unless-stopped
+    extra_hosts:
+      mail.woutvdb.be: 10.10.10.4
 
     depends_on:
       - redis-nextcloud
